@@ -27,7 +27,7 @@ Many object in the library can be saved as files or can be retrieved from files.
     1 2 3
     4 5 6
 
-### Shape Place Puzzle
+### Tangram
 
 Each shape is represented by Shape Form:
 First number represents number of corner points (m). Following m pairs show corner point coordinates. First coordinate should be (0,0)
@@ -48,7 +48,7 @@ Example: 3 0 0 6 0 3 3
 
 **Example:**
 
-    # Example Shape Place Puzzle
+    # Example Tangram Puzzle
     4 0 0 8 8 8 0 0 8
     4
     3 0 0 8 0 8 6
