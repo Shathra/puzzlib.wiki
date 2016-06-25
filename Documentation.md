@@ -59,6 +59,7 @@ Example: 3 0 0 6 0 3 3
 ### TangramSolution
 
 Represented by shape positions. A shape positon format is:
+
     <# of corners> <1st corner positon> <2nd corner position> ...
 
 **Format:**
