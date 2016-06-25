@@ -32,7 +32,9 @@ Many object in the library can be saved as files or can be retrieved from files.
 Each shape is represented by Shape Form:
 First number represents number of corner points (m). Following m pairs show corner point coordinates. First coordinate should be (0,0)
 
-Example: 3 0 0 6 0 3 3
+Example:
+
+    3 0 0 6 0 3 3
 
 **Format:**
 
