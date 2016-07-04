@@ -27,6 +27,37 @@ Many object in the library can be saved as files or can be retrieved from files.
     1 2 3
     4 5 6
 
+### MazePuzzle
+
+**Format:**
+
+    <Header>
+    <Start position>
+    <Finish position>
+    <# of allowed moves>
+    <1st allowed move>
+    <2nd allowed move>
+    .
+    .
+    <nth allowed move>
+    <Maze grid>
+
+**Example:**
+
+    # An example Maze Puzzle
+    0 0
+    2 2
+    4
+    1 0
+    0 1
+    -1 0
+    0 -1
+    # Maze Grid
+    3 3
+    0 1 0
+    0 1 1
+    0 0 0
+
 ### TangramPuzzle
 
 Each shape is represented by Shape Form:
