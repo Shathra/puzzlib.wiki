@@ -1,0 +1,1 @@
+ - If something can be represented as 2tuple and nothing more, do not create a new class for it, just use 2tuple. Methods for it should be static utility function.
